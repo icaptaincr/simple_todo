@@ -1,0 +1,77 @@
+body{
+
+    background: linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2
+    );
+
+    height:100vh;
+
+}
+
+
+.login-box{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    width:350px;
+
+    margin:120px auto;
+
+    box-shadow:0px 10px 25px rgba(0,0,0,0.2);
+
+}
+
+
+h2{
+
+    color:#667eea;
+
+}
+
+
+.btn-primary{
+
+    background:#667eea;
+
+    border:none;
+
+}
+
+
+.todo-card{
+
+    border-radius:15px;
+
+    box-shadow:0px 5px 15px rgba(0,0,0,0.1);
+
+}
+
+body{
+    background: linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2
+    );
+}
+
+
+.todo-card{
+
+    background:white;
+
+    transition:0.3s;
+
+}
+
+
+.todo-card:hover{
+
+    transform:translateY(-5px);
+
+}
